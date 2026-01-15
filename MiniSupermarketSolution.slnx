@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MiniSupermarket.BLL/MiniSupermarket.BLL.csproj" Id="aa8580ed-c552-49c6-b4f1-4f6cd907695b" />
+  <Project Path="MiniSupermarket.DAL/MiniSupermarket.DAL.csproj" Id="1da231ed-2225-4f42-92d5-332b93412c6b" />
+  <Project Path="MiniSupermarket.Entities/MiniSupermarket.Entities.csproj" Id="6fe94795-3d13-41c0-8ab6-08c78ebc1459" />
+  <Project Path="MiniSupermarket.UI/MiniSupermarket.UI.csproj" Id="2b225ab2-ca40-45de-96c8-0ddd733996a0" />
+</Solution>
